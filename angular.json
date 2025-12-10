@@ -24,14 +24,17 @@
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+              "src/favicon.ico",
+              "src/assets"
             ],
+       
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
             ],
+
+
             "server": "src/main.server.ts",
             "outputMode": "server",
             "ssr": {
@@ -62,6 +65,8 @@
           },
           "defaultConfiguration": "production"
         },
+
+    
         "serve": {
           "builder": "@angular/build:dev-server",
           "configurations": {
@@ -74,6 +79,7 @@
           },
           "defaultConfiguration": "development"
         },
+
         "test": {
           "builder": "@angular/build:unit-test"
         }

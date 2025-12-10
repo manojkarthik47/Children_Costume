@@ -1,0 +1,164 @@
+.footer-container {
+  background: #111;
+  color: #ddd;
+  padding: 50px 40px 20px;
+  margin-top: 60px;
+
+  a {
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  a:hover {
+    color: #ff4081;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+
+  .footer-section h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #fff;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-section ul li {
+    margin-bottom: 8px;
+  }
+
+  .footer-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .footer-logo span {
+    color: #ff4081;
+  }
+
+  .social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 12px;
+  }
+
+  .social-icons .icon {
+    font-size: 1.1rem;
+    padding: 10px;
+    background: #222;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+
+  .social-icons .icon:hover {
+    background: #ff4081;
+    color: #fff;
+  }
+
+  .contact p {
+    margin-bottom: 10px;
+  }
+
+  .newsletter {
+    margin-top: 15px;
+    display: flex;
+    gap: 8px;
+
+    input {
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      width: 100%;
+    }
+
+    button {
+      padding: 10px 16px;
+      background: #ff4081;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #e13471;
+    }
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .footer-container .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .footer-container {
+    padding: 30px 20px;
+  }
+
+  /* Make footer vertical */
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  /* Ensure each section is fully visible */
+  .footer-section {
+    width: 100%;
+    border: none;
+    padding-bottom: 0;
+  }
+
+  /* Remove accordion behavior */
+  .footer-section h3::after {
+    content: "";
+  }
+
+  .footer-section ul,
+  .footer-section p,
+  .social-icons,
+  .newsletter {
+    display: block !important;
+    margin-top: 10px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .newsletter button {
+    width: 100%;
+    margin-left: 30%;
+  }
+    .newsletter input {
+    margin-left: 30%;   
+    }
+
+  /* Adjust spacing for cleaner mobile appearance */
+  .footer-section h3 {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+  }
+}

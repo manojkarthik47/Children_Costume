@@ -1,0 +1,165 @@
+.product-details-page {
+  padding: 30px 0;
+}
+
+.details-wrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* LEFT IMAGE SECTION */
+.image-gallery {
+  width: 45%;
+}
+
+.main-image {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.thumbnail-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+
+  .thumb {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+
+    &:hover {
+      border-color: #ff4081;
+    }
+
+    &.active {
+      border-color: #ff4081;
+    }
+  }
+}
+
+/* RIGHT INFO SECTION */
+.product-info {
+  width: 45%;
+
+  .product-title {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  .product-price {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #ff4081;
+    margin: 10px 0;
+  }
+
+  .product-description {
+    color: #777;
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+}
+
+/* Size Section */
+.size-options {
+  display: flex;
+  gap: 10px;
+
+  .size-btn {
+    padding: 8px 18px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    background: white;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      background: #ff4081;
+      color: white;
+    }
+  }
+}
+
+.section-box {
+  margin-bottom: 15px;
+}
+
+.qty-input {
+  width: 100px;
+}
+
+/* Button */
+.add-cart-btn {
+  margin-top: 10px;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+}
+
+/* RELATED PRODUCTS */
+.related-title {
+  margin-top: 40px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  .related-card {
+    background: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+
+    img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .price {
+      margin-top: 5px;
+      color: #ff4081;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .details-wrapper {
+    flex-direction: column;
+  }
+
+  .image-gallery, .product-info {
+    width: 100%;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .related-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
